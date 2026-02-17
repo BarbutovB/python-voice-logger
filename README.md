@@ -1,7 +1,5 @@
 # Python Text-to-Speech & File Project
 
-This project demonstrates basic Python Fundamentals: working with external libraries, file handling, and functions.
-
 ## Features
 - Reads data from a `.txt` file.
 - Uses `pyttsx3` library to convert text to speech.
